@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Olá, eu sou Esdras Caxito
 
-<!--
-**EsdrasCaxito-Developer/EsdrasCaxito-Developer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
 
-Here are some ideas to get you started:
+Sou desenvolvedor apaixonado por tecnologia, soluções criativas e aprendizado contínuo. Gosto de transformar ideias em projetos úteis, bem estruturados e com ótima experiência de uso.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e ferramentas
+
+- **Linguagens:** A definir
+- **Front-end:** A definir
+- **Back-end:** A definir
+- **Banco de dados:** A definir
+- **Ferramentas:** Git, GitHub e outras ferramentas de desenvolvimento
+
+## 📌 Projetos em destaque
+
+### 🔹 Projeto 1
+Descrição breve do projeto, problema resolvido e principais tecnologias utilizadas.
+
+### 🔹 Projeto 2
+Descrição breve do projeto, problema resolvido e principais tecnologias utilizadas.
+
+### 🔹 Projeto 3
+Descrição breve do projeto, problema resolvido e principais tecnologias utilizadas.
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=EsdrasCaxito-Developer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsdrasCaxito-Developer&layout=compact&langs_count=8&theme=tokyonight"/>
+</p>
+
+## 🌐 Onde me encontrar
+
+- 💼 LinkedIn: *Adicione seu link*
+- 📸 Instagram: *Adicione seu link*
+- 🌍 Portfólio: *Adicione seu link*
+- 📧 E-mail: *Adicione seu e-mail*
+
+## 🤝 Vamos conversar
+
+Sempre aberto a colaborar em projetos interessantes, trocar conhecimento e criar novas soluções.
+
+> *“A única maneira de fazer um excelente trabalho é amar o que você faz.”*
