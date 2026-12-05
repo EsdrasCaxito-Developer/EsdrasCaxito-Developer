@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Esdras Domingos
 
-Sou estudante de desenvolvimento de software e tecnologia, com interesse em programação, algoritmos, estrutura de dados, desenvolvimento web e análise de dados.
+Sou estudante de **Engenharia Informática**, com interesse em programação, algoritmos, estrutura de dados, desenvolvimento web e análise de dados.
 
 ## 🛠️ Tecnologias
 
