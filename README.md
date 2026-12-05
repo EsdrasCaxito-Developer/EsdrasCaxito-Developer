@@ -57,7 +57,7 @@ Conteúdos e exercícios de estudo em **PHP** e desenvolvimento web.
 
 - GitHub:    [github.com/EsdrasCaxito-Developer](https://github.com/EsdrasCaxito-Developer)
 - Email:     mateusesdras@gmail.com
-- Linkedin:  <a href="www.linkedin.com/in/esdras-mateus-57522432b" target="_blank">www.linkedin.com/in/esdras-mateus-57522432b</a>
+- Linkedin:  www.linkedin.com/in/esdras-mateus-57522432b
 
 ## 🤝 Vamos conversar
 
