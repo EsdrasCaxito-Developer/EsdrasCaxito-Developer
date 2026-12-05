@@ -21,9 +21,6 @@ Sou estudante de desenvolvimento de software e tecnologia, com interesse em prog
 ### [EINF3-T1_TP1_Grupo8](https://github.com/EsdrasCaxito-Developer/EINF3-T1_TP1_Grupo8)
 Projeto acadêmico em **C**, desenvolvido em grupo. Repositório que reúne os arquivos e a implementação do trabalho prático da disciplina.
 
-### [Rotas](https://github.com/EsdrasCaxito-Developer/Rotas)
-Projeto recente desenvolvido em **C**, voltado para o estudo e a prática de rotinas de programação.
-
 ### [Listas Encadeadas](https://github.com/EsdrasCaxito-Developer/Listas-Encadeadas)
 Implementação em **C** de listas encadeadas, explorando estruturas de dados dinâmicas, operações sobre nós e manipulação de memória.
 
