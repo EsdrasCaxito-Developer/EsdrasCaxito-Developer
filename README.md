@@ -54,14 +54,15 @@ Conteúdos e exercícios de estudo em **PHP** e desenvolvimento web.
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=EsdrasCaxito-Developer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true">
+  
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsdrasCaxito-Developer&layout=compact&langs_count=8&theme=tokyonight">
 </p>
 
 ## 🌐 Contato
 
-- 💼 GitHub: [github.com/EsdrasCaxito-Developer](https://github.com/EsdrasCaxito-Developer)
+- GitHub:    [github.com/EsdrasCaxito-Developer](https://github.com/EsdrasCaxito-Developer)
 - Email:     mateusesdras@gmail.com
-- -Linkedin: www.linkedin.com/in/esdras-mateus-57522432b
+- Linkedin:  www.linkedin.com/in/esdras-mateus-57522432b
 
 ## 🤝 Vamos conversar
 
